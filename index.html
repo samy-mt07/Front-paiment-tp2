@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Paiment Stripe Phase 1 et 2</title>
+    <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+    <div id="cart-paiment"
+    <h1 id="paie">Paiment</h1>
+    <form id="payment-form">
+    <div>
+    <label for="amount">Montant</label>
+    <input type="number"
+    id="amount"
+    name="amount"
+    min="1"
+    step="1"
+    required
+    value="10" />
+    </div>
+
+    <div>
+    <label for="Email">Email</label>
+
+    <input type="email"
+    id="email"
+    name="email"
+    required
+    placeholder="test@example.com" />
+    </div>
+    <div>
+    <label>Carte bancaire</label>
+
+    <div id="card-element"></div>
+    </div>
+
+    <button type="submit" id="submit-button">
+    Pay $10.00
+    </button>
+    afficher des messages
+    <div id="messages"
+    style="margin-top: 10px; color: blue;">
+
+    </div>
+    </form>
+
+
+    <script src="https://js.stripe.com/v3/"></script>
+
+
+
+    <script src="./payment.js"></script>
+</body>
+</html>
+
